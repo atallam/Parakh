@@ -1,3 +1,5 @@
+> **Superseded by [parakh-advisor](https://github.com/atallam/parakh-advisor).** This repo is frozen at tag `v1-final`.
+
 # Parakh
 
 Personal NSE stock-analysis framework: value and momentum lenses, a verdict policy, Telegram
